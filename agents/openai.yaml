@@ -1,0 +1,3 @@
+interface:
+  display_name: "Systemic Cause Analysis"
+  short_description: "Trace what drives a problem and how to prevent recurrence"
